@@ -2,8 +2,8 @@
   "version": 1,
   "source": "openprinttag",
   "sourceUrl": "https://github.com/OpenPrintTag/openprinttag-database",
-  "lastSynced": "2026-11-30T15:37:07.042Z",
-  "entryCount": 14857,
+  "lastSynced": "2026-12-01T22:45:50.083Z",
+  "entryCount": 14862,
   "entries": [
     {
       "id": "123-3d-abs-bruin",
@@ -109926,6 +109926,14 @@
       "searchText": "sunlu petg petg brown coffee"
     },
     {
+      "id": "sunlu-petg-coffee-brown",
+      "brand": "SUNLU",
+      "material": "PETG",
+      "name": "PETG Coffee Brown",
+      "hex": "#362111",
+      "searchText": "sunlu petg petg coffee brown"
+    },
+    {
       "id": "sunlu-petg-cyan",
       "brand": "SUNLU",
       "material": "PETG",
@@ -109980,6 +109988,14 @@
       "name": "PETG Purple",
       "hex": "#8d65c7",
       "searchText": "sunlu petg petg purple"
+    },
+    {
+      "id": "sunlu-petg-roasted-chestnut",
+      "brand": "SUNLU",
+      "material": "PETG",
+      "name": "PETG Roasted Chestnut",
+      "hex": "#1d0e07",
+      "searchText": "sunlu petg petg roasted chestnut"
     },
     {
       "id": "sunlu-petg-silver",
@@ -111438,6 +111454,14 @@
       "searchText": "sunlu pla upgrade pla+ yellow"
     },
     {
+      "id": "sunlu-pp-natural",
+      "brand": "SUNLU",
+      "material": "PP",
+      "name": "PP Natural",
+      "hex": "#fefeff",
+      "searchText": "sunlu pp pp natural"
+    },
+    {
       "id": "sunlu-high-speed-95a-tpu-black",
       "brand": "SUNLU",
       "material": "TPU",
@@ -112348,6 +112372,22 @@
       "name": "PA6-CF Carbon Fiber Nylon Black",
       "hex": "#1d1d1d",
       "searchText": "tinmorry pa6 pa6-cf carbon fiber nylon black"
+    },
+    {
+      "id": "tinmorry-pa6-gf-glass-fiber-nylon-black",
+      "brand": "TINMORRY",
+      "material": "PA6",
+      "name": "PA6-GF Glass Fiber Nylon Black",
+      "hex": "#1d1d1d",
+      "searchText": "tinmorry pa6 pa6-gf glass fiber nylon black"
+    },
+    {
+      "id": "tinmorry-pc-gf-frosted-white",
+      "brand": "TINMORRY",
+      "material": "PC",
+      "name": "PC-GF Frosted White",
+      "hex": "#efefef",
+      "searchText": "tinmorry pc pc-gf frosted white"
     },
     {
       "id": "tinmorry-carbon-fiber-pet-matt-black",
