@@ -2,8 +2,8 @@
   "version": 1,
   "source": "openprinttag",
   "sourceUrl": "https://github.com/OpenPrintTag/openprinttag-database",
-  "lastSynced": "2026-12-01T22:45:50.083Z",
-  "entryCount": 14862,
+  "lastSynced": "2026-12-03T03:55:05.744Z",
+  "entryCount": 14865,
   "entries": [
     {
       "id": "123-3d-abs-bruin",
@@ -25814,6 +25814,14 @@
       "searchText": "creality petg petg blue"
     },
     {
+      "id": "creality-petg-brown",
+      "brand": "Creality",
+      "material": "PETG",
+      "name": "PETG Brown",
+      "hex": "#8f583b",
+      "searchText": "creality petg petg brown"
+    },
+    {
       "id": "creality-petg-digital-blue",
       "brand": "Creality",
       "material": "PETG",
@@ -25836,6 +25844,14 @@
       "name": "PETG Green",
       "hex": "#41a840",
       "searchText": "creality petg petg green"
+    },
+    {
+      "id": "creality-petg-magenta",
+      "brand": "Creality",
+      "material": "PETG",
+      "name": "PETG Magenta",
+      "hex": "#e93cac",
+      "searchText": "creality petg petg magenta"
     },
     {
       "id": "creality-petg-pink",
@@ -73268,6 +73284,14 @@
       "name": "Regulation Gray PLA",
       "hex": "#949a9e",
       "searchText": "polar filament pla regulation gray pla"
+    },
+    {
+      "id": "polar-filament-retro-platinum-pla",
+      "brand": "Polar Filament",
+      "material": "PLA",
+      "name": "Retro Platinum PLA",
+      "hex": "#ece7da",
+      "searchText": "polar filament pla retro platinum pla"
     },
     {
       "id": "polar-filament-rocket-red-pla",
